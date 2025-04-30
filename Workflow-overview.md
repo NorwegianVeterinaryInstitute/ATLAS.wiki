@@ -4,5 +4,5 @@ The automation of transferring files and creating directories ensures that every
 The scripts are designed to be used in a specific order:
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/cd85182b-2774-4a04-a414-ae811562c4c6" width=50% height=50%>
+<img src="https://github.com/user-attachments/assets/cd85182b-2774-4a04-a414-ae811562c4c6" width=70% height=70%>
 </p>
