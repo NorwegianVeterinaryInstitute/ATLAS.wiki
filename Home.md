@@ -1,4 +1,4 @@
-![](https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/master/img/atlas_logo.png)
+![](https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/main/img/atlas_logo.png)
 
 This is the main documentation for ATLAS.
 
