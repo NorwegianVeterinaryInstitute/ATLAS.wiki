@@ -3,7 +3,7 @@
 
 # Setup and Overview
 * [Setup](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Setup)
-* [Workflow Overview](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/2.-Workflow-overview)
+* [Workflow Overview](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Workflow-overview)
 
 # Script pages
 * [1. Create Project](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/3.-Create-project)
