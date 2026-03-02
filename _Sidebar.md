@@ -1,8 +1,8 @@
 # Overview
-#### [Home](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki)
-#### [Setup](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Setup)
-##### [Workflow Overview](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Workflow-overview)
+### [Home](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki)
+### [Setup](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Setup)
+### [Workflow Overview](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Workflow-overview)
 
 # Script pages
-* [1. Create Project](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Create-project)
-* [2. Activate Data](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Activate-data)
+### [1. Create Project](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Create-project)
+### [2. Activate Data](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Activate-data)
