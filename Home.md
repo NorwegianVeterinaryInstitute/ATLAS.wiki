@@ -1,5 +1,6 @@
 ![](https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/main/img/atlas_logo.png)
 
-ATLAS (**A**utomated **T**ransfer, **L**ogging, **A**rchiving, and **S**tructures) is a workflow concept for managing sequencing- and analysis data. The ATLAS scripts ensures that the data flow is safe and reproducible, and enables collaborative and structured analyses. 
+## Background
+At the Norwegian Veterinary Institute, we faced several challenges on our high-performance computing cluster: How do we make sure that users are more space-efficient? How can we create a structure that encourages collaboration? How do we make it easier for users to clean up their data after analysis completion? And lastly, how can we work more reproducible and safe? Taking these questions into consideration, we created ATLAS (**A**utomated **T**ransfer, **L**ogging, **A**rchiving, and **S**tructures), a workflow concept for managing sequencing- and analysis data. The ATLAS scripts ensures that the data flow is safe and reproducible, and enables collaborative and structured analyses. It handles data transfer from our sequencing storage to our high performance computing cluster for analysis, and enables temporary storage of analysis data not currently worked on, freeing up valuable disk space for other users. Further, the scripts allow for proper archiving of complete analysis data.
 
 Navigate through the help pages for more information!
