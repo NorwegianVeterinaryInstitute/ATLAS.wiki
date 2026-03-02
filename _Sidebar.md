@@ -16,3 +16,6 @@
 ### [Freeze Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Freeze-Study)
 ### [Thaw Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Thaw-Study)
 ### [Archive Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Archive-Study)
+
+# Saga users
+### [Saga configuration](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Saga-configuration)
