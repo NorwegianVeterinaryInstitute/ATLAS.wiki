@@ -22,12 +22,6 @@ First, the `create_project.sh` script is used to generate the top-level director
 
 <br>
 
-<br>
-
-<br>
-
-<br>
-
 The scripts follow a set of core concepts:
 ### Activate
 Activating data is here defined as unpacking and transfering data from tarballs to an active directory. The concept is designed to only extract what you need, and not moving and unpacking whole tarballs. This ensures that a lot less storage space is used. Activating data also encompass validation and logging of the file transfer, ensuring reproducibility.
