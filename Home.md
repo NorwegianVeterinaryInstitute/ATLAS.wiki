@@ -1,4 +1,5 @@
 ![](https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/main/img/atlas_logo.png)
 
-ATLAS (**A**utomated **T**ransfer, **L**ogging, **A**rchiving, and **S**tructures) is a set of scripts that encompasses the main workflow on Saga. The principle of the scripts located in this repository is to make it easier for users to work reproducibly, collaboratively, and structured.
-The automation of transferring files and creating directories ensures that everyone adhere to the same structure, which makes collaboration much easier. Proper temporary storage and archiving enables reproducible work, and makes it easier to publish the analyses afterwards.
+ATLAS (**A**utomated **T**ransfer, **L**ogging, **A**rchiving, and **S**tructures) is a workflow concept for managing sequencing- and analysis data. The ATLAS scripts ensures that the data flow is safe and reproducible, and enables collaborative and structured analyses. 
+
+Navigate through the help pages for more information!
