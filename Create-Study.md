@@ -1,4 +1,3 @@
-### 3. Create study
 This script will connect the activated data and the initially created project to a specific individual study. A study is a sub-directory of a project, and holds a set of files that are used to ensure reproducibility and easier collaboration. The script is used as follows:
 
 ```
