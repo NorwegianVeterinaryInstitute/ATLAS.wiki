@@ -1,5 +1,4 @@
-# Home
-* [Home](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki)
+# [Home](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki)
 
 # Setup and Overview
 * [Setup](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Setup)
@@ -7,4 +6,4 @@
 
 # Script pages
 * [1. Create Project](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Create-project)
-* [2. Activate Data](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/4.-Activate-data)
+* [2. Activate Data](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Activate-data)
