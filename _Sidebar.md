@@ -4,7 +4,10 @@
 > [1. Core concepts](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Workflow-overview#core-concepts)
 
 > [2. Workflow example](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Workflow-overview#workflow-example)
-### [Setup](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Setup)
+### [Installation and configuration](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Installation-and-configuration)
+> [1. Installation](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Installation-and-configuration#installation)
+
+> [2. Configuration](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Installation-and-configuration#configuration)
 
 # Script pages
 ### [1. Create Project](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Create-project)
