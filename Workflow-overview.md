@@ -1,6 +1,6 @@
-The overall workflow is described in the figure below.
+A workflow example is presented in the figure below.
 
-https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/main/img/atlas_data_flow.png
+![](https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/main/img/atlas_data_flow.png)
 
 
 The following core concepts encompass the ATLAS workflow.
