@@ -1,5 +1,5 @@
 # Setup and Overview
-* [Setup](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/1.-Setup)
+* [Setup](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Setup)
 * [Workflow Overview](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/2.-Workflow-overview)
 
 # Script pages
