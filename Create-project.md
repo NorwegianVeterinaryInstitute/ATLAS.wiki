@@ -1,4 +1,4 @@
-The first script is the `create_project.sh` script. This will generate a project directory in `~/nn9305k/projects` and populate it with necessary log files. The project directory is the top-most directory that is used to group all studies related to the project.
+The `create_project.sh` script will generate a directory in `PROJ_DIR`, defined in the configuration. This directory is conceptually the topmost directory that is used to group all studies related to the project. The script will also populate the project directory with necessary log files. The project readme needs to be created as `project_readme.txt` in the `TEMPLATE_DIR`, defined in the configuration, for the script to properly function. This allows the administrator of the system to set necessary information in the readme, tailored to their own setup. Lastly, the script creates a `creation.txt` file, which logs which user created the directory, and when.
 
 Usage:
 
@@ -6,7 +6,7 @@ Usage:
 create_project.sh <projectNumber_projectName>
 ```
 
-Note that the two elements, projectNumber and projectName are mandatory. No underscores are allowed within each of these elements. The project number should preferably be the internal NVI project number, but can also be NRC project numbers or others. If no project number exists, please use other information that is useful or that helps other users identify which project this directory is connected to.
+Note that the two elements, projectNumber and projectName are mandatory. No underscores are allowed within each of these elements. The project number should preferably be internal project numbers, but can also be set to reflect other things.
 
 Example:
 If the project name is "Cool Project" and the internal project number is "11111", then the resulting naming convention would be:
