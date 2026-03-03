@@ -18,7 +18,7 @@ nano $HOME/.bashrc
 
 Add the following line at the end of the file:
 ```
-export XDG_CONFIG_HOME=/cluster/projects/nn9305k/.config/atlas/config.sh
+export XDG_CONFIG_HOME=/cluster/projects/nn9305k/.config/
 ```
 
 Save the file and log out and back in. ATLAS is now configured with the proper directory paths.
