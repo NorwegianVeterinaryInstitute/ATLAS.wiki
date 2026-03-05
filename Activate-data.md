@@ -32,8 +32,8 @@ project_experiment_YYYYMMDD
 |- sampleid2_R2.fastq.gz
 |- info.txt
 |- sha512sums.txt
-|- reads.csv
+|- data.csv
 |- (missing_files.csv)
 ```
 
-The `reads.csv` file is a copy of the input csv used with the script. This is to ensure proper documentation and that the files can be reconstituted during freezing and thawing. The `info.txt` file holds information on who created the directory, which project it is under, and what study it is connected to.
+The `data.csv` file is a copy of the input csv used with the script. This is to ensure proper documentation and that the files can be reconstituted during freezing and thawing. The `info.txt` file holds information on who created the directory, which project it is under, and what study it is connected to.
