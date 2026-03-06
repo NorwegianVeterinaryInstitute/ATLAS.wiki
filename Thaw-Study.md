@@ -6,6 +6,7 @@ thaw_study.sh -s <study_dir> -p <project_dir>
 Flags:
 -s STUDY_DIR     Name of the study directory to thaw
 -p PROJECT_DIR   Name of the project directory to restore the study to
+-h               Print help message
 ```
 
 When running the script, it will log the un-stashing of the study within the project directory.
