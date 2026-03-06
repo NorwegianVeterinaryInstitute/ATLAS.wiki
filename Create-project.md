@@ -6,8 +6,8 @@ Usage:
 create_project.sh -p <projectNumber_projectName>
 
 Flags:
--p     Name of the project in format: projectNumber_projectName
--h     Print help message
+-p PROJECT_NAME     Name of the project in format: projectNumber_projectName
+-h                  Print help message
 
 ```
 
