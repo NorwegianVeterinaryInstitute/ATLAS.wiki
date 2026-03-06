@@ -5,11 +5,11 @@ The `activate_data.sh` script will take a `csv` file as input, as well as a stud
 activate_data.sh -c <csv> -d <project_study_YYYYMMDD> -p <project_dir> -a -h
 
 Flags:
--c INPUT_CSV      Path to CSV file containing sample names and tarball paths
--d OUTPUT_DIR     Output directory name in format: project_study_YYYYMMDD
--p PROJECT_DIR    Name of the project directory (optional, to be used with append mode)
--a                Append mode (optional)
--h                Show this help message
+    -c INPUT_CSV      Path to CSV file containing sample names and tarball paths
+    -d OUTPUT_DIR     Output directory name in format: project_study_YYYYMMDD
+    -p PROJECT_DIR    Name of the project directory (optional, to be used with append mode)
+    -a                Append mode (optional)
+    -h                Show this help message
 ```
 
 ### Input csv
