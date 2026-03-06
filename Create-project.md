@@ -3,7 +3,12 @@ The `create_project.sh` script will generate a directory in `PROJ_DIR`, defined 
 Usage:
 
 ```
-create_project.sh <projectNumber_projectName>
+create_project.sh -p <projectNumber_projectName>
+
+Flags:
+-p     Name of the project in format: projectNumber_projectName
+-h     Print help message
+
 ```
 
 Note that the two elements, projectNumber and projectName are mandatory. No underscores are allowed within each of these elements. The project number should preferably be internal project numbers, but can also be set to reflect other things.
