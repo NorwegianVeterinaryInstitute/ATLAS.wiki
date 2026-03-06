@@ -17,9 +17,10 @@ The input csv has to be a comma-separated text file containing two columns, one 
 
 In the example below, sample 1 and two are located in the same tarball, while sample 3 is in a different tarball.
 ```
+id,tarball
 sample1,/path/to/tarball1.tar
 sample2,/path/to/tarball1.tar
-sample3/path/to/tarball2.tar
+sample3,/path/to/tarball2.tar
 ```
 
 The naming convention of the output directory is mandatory. No underscores are allowed within each element in the name. Here, `projects` refers to the name of the project directory created over (only the name, the second element of the directory name). The second element, `study`, refers to the name of the study where this data is to be used, see under the `create_study.sh` documentation. Lastly, the YYYYMMDD is the date of creation, in that exact order. The script will stop and provide an error message if the date is formatted wrong.
