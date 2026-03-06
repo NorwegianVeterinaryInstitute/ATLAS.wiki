@@ -1,7 +1,12 @@
 This script will connect the activated data and the initially created project to a specific individual study. A study is a sub-directory of a project, and holds a set of files that are used to ensure reproducibility and easier collaboration. The script is used as follows:
 
 ```
-create_study.sh <project_dir> <data_dir>
+create_study.sh -p <project_dir> -d <data_dir>
+
+Flags:
+-p PROJECT_DIR    Name of the project directory
+-d DATA_DIR       Name of the data directory
+-h                Print help message
 ```
 
 The `project_dir` parameter is the name of the project directory created by the `create_project.sh` script. The `data_dir` parameter is the name of the directory created by the `activate_data.sh` script. Please note that no paths to the directories are needed in the command - the script knows where the directories are located.
