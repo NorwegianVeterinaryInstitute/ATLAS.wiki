@@ -11,7 +11,7 @@
 
 # Script pages
 ### [create_project.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/create_project.sh)
-### [Activate Data](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Activate-data)
+### [activate_data.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/activate_data.sh)
 ### [Create Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Create-Study)
 ### [Freeze Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Freeze-Study)
 ### [Thaw Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Thaw-Study)
