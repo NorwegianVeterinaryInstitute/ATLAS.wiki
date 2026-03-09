@@ -23,54 +23,112 @@ activate_data.sh -c INPUT_CSV -d OUTPUT_DIR [-a] [-p PROJECT_NAME] [-h]
 ```
 
 ### Arguments
+| Flag | Required | Description | Format | Example |
+|------|----------|-------------|--------|---------|
+| `-h` | No       | Show help message | None | `-h`|
+| `-c` | Yes      | Input csv with sample names and tarball paths | Path to `.csv` | `samples.csv` |
+| `-d` | Yes      | Output directory name under `ACTIVE_DATA_DIR` | `project_study_YYYYMMDD` | `myproj_study1_20260309` |
+| `-a` | No       | Append mode (add data to existing directory) | Switch | `-a` |
+| `-p` | Conditionally | Project directory name, required when `-a` is used | `string_projectName` | `12345_myProject` |
 
+## Naming Rules (`-d`)
+`OUTPUT_DIR` must follow:
+- `<project_study_YYYYMMDD>`
+- Project and study parts may contain letters, numbers, and hyphen
+- No underscores inside project/study parts
+- Date must be exactly eight digits and a real date.
 
-
-
-### Flag explanations
-#### `-c INPUT_CSV`
-The input csv has to be a comma-separated text file with a header line, containing two columns, one for sample ID, and one for tarball path. All paths have to be absolute. The script will loop through this file and identify read files in the tarballs based on partial-matching to the respective sample ID, and file endings of `fq.gz` or `fastq.gz`. Thus, it is important that the sample IDs exactly match some part of the read file names, otherwise the script will output them in the `missing_samples.csv` file.
-
-In the example below, sample 1 and two are located in the same tarball, while sample 3 is in a different tarball.
+Regex used:
+```bash
+^([a-zA-Z0-9-]+)_([a-zA-Z0-9-]+)_([0-9]{8})$
 ```
-id,tarball
+
+## Input CSV
+The input csv is expected to have two columns with headers. Header names are irrelevant. Expected columns:
+`sample_name,path/to/tarball.tar`
+
+Supported patterns:
+- Quoted or unquoted fields
+- Multiple tarballs in second field, comma separated and under one quote
+- Empty lines
+
+Examples:
+
+```
 sample1,/path/to/tarball1.tar
-sample2,/path/to/tarball1.tar
-sample3,/path/to/tarball2.tar
+"sample2","/path/to/tarball2.tar"
+"sample3","/path/to/tarball1.tar,/path/to/tarball3.tar"
 ```
 
-#### `-d OUTPUT_DIR`
-The naming convention of the output directory is mandatory. No underscores are allowed within each element in the name. Here, `project` refers to the name of the overall project directory (only the name, the second element of the directory name). The second element, `study`, refers to the name of the study where this data is to be used, see under the `create_study.sh` documentation. Lastly, the YYYYMMDD is the date of creation, in that exact order. The script will stop and provide an error message if the date is formatted wrong.
+If several tarballs are present on the same line, the respective sampleID will be searched for in all tarballs on that line.
 
-#### `-p PROJECT_DIR`
-Only used with `-a`, append mode. The name of the project connected to the data is supplied here.
+## Prerequisites
+- Config file must exist at:
+  - `${ATLAS_CONFIG}`, or
+  - `${XDG_CONFIG_HOME:-$HOME/.config}/atlas/config.sh`
+- Config file should define at least:
+  - `ACTIVE_DATA_DIR`
+  - `PROJ_DIR`
+- `lib.sh` must exist and is sourceable
+- Required external tools are available (`tar`,`dos2unix`,`sha512sum`, etc.)
 
-#### `-a` 
-Activates append mode. Must be supplied along with `-p`.
+## What the script does
+1. Parses flags and validates required input
+2. Resolves and sources config and `lib.sh`
+3. Validates `-d` naming convention and date
+4. Converts CSV line endings with `dos2unix`
+5. Calls `check_tarballs` from `lib.sh` and computes `EXPECTED_READS`
+6. Calls `transfer_files` from `lib.sh` to extract and register reads
+7. Writes logs and metadata files depending on mode
 
-### Normal mode
-The script will take a `csv` file as input, as well as a data directory name. It will then generate this directory in `ACTIVE_DATA_DIR`, defined in the configuration, followed by identification and safe transfer of read files from the paths defined in the `csv` file. The script will count the expected number of read files from the input `csv`, and output any missing samples in `missing_samples.csv`. Lastly, the script will populate the created active data directory with log files including information on who created it and when, as well as which project and study the data is connected to. A copy of the input `csv` file is also included in the directory. 
+## Output
+### Non-append mode
+Creates `${ACTIVE_DATA_DIR}/{OUTPUT_DIR}` and populates:
+- `fastq.gz`/`fq.gz` files: The actual read files extracted from the tarballs
+- `sha512sums.txt`: sha512sum-values for all read files
+- `transferred_reads.txt`: A list of the reads transferred
+- `info.txt`: Who activated the data and when
+- `data.csv`: A copy of the input csv file
+- `missing_samples.csv`: A list of samples not found the tarball(s)
 
 ### Append mode
-In append mode, activated with the flag `-a`, the script will append the reads defined in the input `csv` to an existing data directory connected to a study. In append mode, the project name must be supplied with the flag `-p`, along with the existing data directory name with `-d`. The script will compare the input `csv` with the previously used input `csv` and look for duplicates. If duplicates are detected, the script will stop and print the duplicated lines. After successful transfer of the additional read files, an `append_log.txt` file is generated and added to the existing data directory and the study directory, as well symbolic links to the additional reads in the study directory.
+Updates existing active/study directories and adds:
+- New `fastq.gz`/`fq.gz` files
+- Updated `sha512sums.txt`
+- `appended_reads.txt`: A list of the appended reads
+- `append_log.txt`: Who appended the data and when
+- Updated `data.csv`
+- Updated `missing_samples.csv`, if relevant
 
+And copies updated files to the connected study directory at:
+``${PROJ_DIR}/${PROJECT_NAME}/study_${OUTPUT_DIR}`
 
+## Error Messages
+- `Error: Missing required argument <flag>...`
+  - Missing required argument to the respective flag.
+- `Error: Append mode requires -p...`
+  - `-a` used without `-p`
+- `Config not found: <path>`
+  - Config file not found at resolved location.
+- `Error: Invalid date...`
+  - Date part of `-d` is not a real `YYYYMMDD`.
+- `Output directories do not exist, cannot append`
+  - Append mode target paths missing.
+- `Error: these sample/tarball combinations already exist:`
+  - Append input conflicts with existing data.csv.
 
-### Output
-
-The resulting output directory will look like this:
-
+## Examples
+Show help
+```bash
+activate_data.sh -h
 ```
-project_experiment_YYYYMMDD
-|
-|- sampleid1_R1.fastq.gz
-|- sampleid1_R2.fastq.gz
-|- sampleid2_R1.fastq.gz
-|- sampleid2_R2.fastq.gz
-|- info.txt
-|- sha512sums.txt
-|- data.csv
-|- (missing_files.csv)
+
+New activation
+```bash
+activate_data.sh -c test.csv -d myproj_mystudy_20260309
 ```
 
-The `data.csv` file is a copy of the input csv used with the script. This is to ensure proper documentation and that the files can be reconstituted during freezing and thawing. The `info.txt` file holds information on who created the directory, which project it is under, and what study it is connected to.
+Append to existing study
+```bash
+activate_data.sh -c newdata.csv -d myproj_mystudy_20260309 -a -p 12345_myproj
+```
