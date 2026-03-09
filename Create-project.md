@@ -17,7 +17,7 @@ create_project.sh -p 12345_MyProject
 
 ### Usage
 ```bash
-create_project.sh -p <string_projectname> (-h)
+create_project.sh (-h) -p <string_projectname>
 ```
 
 #### Arguments
