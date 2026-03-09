@@ -9,12 +9,6 @@ Use this script when starting a new project before creating studies or activatin
 create_project.sh -p 12345_MyProject
 ```
 
-## Expected result:
-- Directory created at `${PROJ_DIR}/12345_MyProject`
-- `creation.txt` created with creator and timestamp 
-- `README.txt` copied from template
-
-
 ## Usage
 ```bash
 create_project.sh -p string_projectname [-h]
