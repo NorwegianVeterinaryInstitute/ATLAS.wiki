@@ -10,7 +10,7 @@
 > [2. Configuration](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Installation-and-configuration#configuration)
 
 # Script pages
-### [Create Project](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Create-project)
+### [create_project.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/create_project.sh)
 ### [Activate Data](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Activate-data)
 ### [Create Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Create-Study)
 ### [Freeze Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Freeze-Study)
