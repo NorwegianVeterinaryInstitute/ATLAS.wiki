@@ -1,5 +1,3 @@
-# `create_project.sh`
-
 ### Purpose
 The script will generate a directory in `PROJ_DIR`, defined in the configuration. This directory is conceptually the topmost directory that is used to group all studies related to the project. The script will also populate the project directory with metadata files.
 
