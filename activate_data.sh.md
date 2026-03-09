@@ -1,16 +1,32 @@
-The `activate_data.sh` script is used to activate data for analysis, or in other words, transferring raw sequencing data from a storage directory to `ACTIVE_DATA_DIR`, defined in the configuration. The script has two main functionalities, the normal data activation mode, and the `append` mode.
+## Purpose
+The script is used to activate data for analysis, or in other words, transferring raw sequencing data from a storage directory to `ACTIVE_DATA_DIR`, defined in the configuration.
 
-### Usage
-```
-activate_data.sh -c <csv> -d <project_study_YYYYMMDD> -p <project_dir> -a -h
+## When to use
+Use this script to populate an activate data directory for a study, either:
+- Initial activation (new output directory)
+- Append mode (`-a`) to add new data to an existing study/data directory pair
 
-Flags:
-    -c INPUT_CSV      Path to CSV file containing sample names and tarball paths
-    -d OUTPUT_DIR     Output directory name in format: project_study_YYYYMMDD
-    -p PROJECT_DIR    Name of the project directory (optional, to be used with append mode)
-    -a                Append mode (optional)
-    -h                Show this help message
+## Quick Start
+
+```bash
+activate_data.sh -c samples.csv -d myproj_study1_20260309
 ```
+
+Append mode example:
+```bash
+activate_data.sh -c new_samples.csv -d myproj_study1_20260309 -a -p 12345_myproj
+```
+
+## Usage
+```bash
+activate_data.sh -c INPUT_CSV -d OUTPUT_DIR [-a] [-p PROJECT_NAME] [-h]
+```
+
+### Arguments
+
+
+
+
 ### Flag explanations
 #### `-c INPUT_CSV`
 The input csv has to be a comma-separated text file with a header line, containing two columns, one for sample ID, and one for tarball path. All paths have to be absolute. The script will loop through this file and identify read files in the tarballs based on partial-matching to the respective sample ID, and file endings of `fq.gz` or `fastq.gz`. Thus, it is important that the sample IDs exactly match some part of the read file names, otherwise the script will output them in the `missing_samples.csv` file.
