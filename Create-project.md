@@ -1,23 +1,73 @@
-The `create_project.sh` script will generate a directory in `PROJ_DIR`, defined in the configuration. This directory is conceptually the topmost directory that is used to group all studies related to the project. The script will also populate the project directory with necessary log files. The project readme needs to be created as `project_readme.txt` in the `TEMPLATE_DIR`, defined in the configuration, for the script to properly function. This allows the administrator of the system to set necessary information in the readme, tailored to their own setup. Lastly, the script creates a `creation.txt` file, which logs which user created the directory, and when.
+# `create_project.sh`
 
-Usage:
+### Purpose
+The script will generate a directory in `PROJ_DIR`, defined in the configuration. This directory is conceptually the topmost directory that is used to group all studies related to the project. The script will also populate the project directory with metadata files.
 
+### When To Use
+Use this script when starting a new project before creating studies or activating data.
+
+### Quick Start
+```bash
+create_project.sh -p 12345_MyProject
 ```
-create_project.sh -p <projectNumber_projectName>
 
-Flags:
--p PROJECT_NAME     Name of the project in format: projectNumber_projectName
--h                  Print help message
+### Expected result:
+- Directory created at `${PROJ_DIR}/12345_MyProject`
+- `creation.txt` created with creator and timestamp 
+- `README.txt` copied from template
 
+
+### Usage
+```bash
+create_project.sh -p <string_projectname> (-h)
 ```
 
-Note that the two elements, projectNumber and projectName are mandatory. No underscores are allowed within each of these elements. The project number should preferably be internal project numbers, but can also be set to reflect other things.
+#### Arguments
 
-Example:
-If the project name is "Cool Project" and the internal project number is "11111", then the resulting naming convention would be:
+| Flag | Required | Description | Format | Example |
+|------|----------|-------------|--------|---------|
+| `-h` | No       | Show help message | None | `-h`|
+| `-p` | Yes      | Name of the project directory to create | `string_projectName` | `12345_myProject` |
 
-`11111_coolproject`
+### Naming rules
+`PROJECT_NAME` must follow:
+- Exactly two parts separated by one underscore: `string_projectName`
+- Allowed characters in each part: letters (`a-z`, `A-Z`), numbers (`0`-`9`), and hyphen (`-`)
+- Underscores within each part is not allowed
 
-Always check if there is an existing project directory for your project before you use this script. The script will stop if it detects that the
-directory you want to create already exists. However it will not detect deviations of the same project name. Thus, make sure you have checked if
-a directory has already been created for your project.
+Regex used by script:
+```
+^([a-zA-Z0-9-]+)_([a-zA-Z0-9-]+)$
+```
+
+Examples:
+- Valid: `12345_MyProject`
+- Valid: `norway_ringtest`
+- Invalid: `12345_my_project`
+
+### Prerequisites
+- Config file must exist at:
+  - `${ATLAS_CONFIG}`, or
+  - `${XDG_CONFIG_HOME:-$HOME/.config}/atlas/config.sh`
+- Config file must define:
+  - `PROJ_DIR`
+  - `TEMPLATE_DIR`
+- Template file must exist:
+  - `${TEMPLATE_DIR}/project_readme.txt`
+
+### Output
+Created in `${PROJ_DIR}/${PROJECT_NAME}`:
+- `creation.txt`
+- `README.txt` (copied from `${TEMPLATE_DIR}/project_readme.txt`)
+
+### Error messages
+- `Error: Missing required argument -p (project directory name)`
+  - Required flag (`-p`) not provided.
+- `Config not found: <path>`
+  - Config file not found at resolved location.
+- `Error: Project README template not found at <path>`
+  - Template file is missing.
+- `Error: Input must follow the format string_projectName`
+  - Input did not match required naming format.
+- `Output directory already exists. Please choose a different name`
+  - Project directory already exists at destination path.
