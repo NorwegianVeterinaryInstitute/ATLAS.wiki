@@ -61,15 +61,6 @@ If several tarballs are present on the same line, the respective sampleID will b
 - `lib.sh` must exist and is sourceable
 - Required external tools are available (`tar`,`dos2unix`,`sha512sum`, etc.)
 
-## What the script does
-1. Parses flags and validates required input
-2. Resolves and sources config and `lib.sh`
-3. Validates `-d` naming convention and date
-4. Converts CSV line endings with `dos2unix`
-5. Calls `check_tarballs` from `lib.sh` and computes `EXPECTED_READS`
-6. Calls `transfer_files` from `lib.sh` to extract and register reads
-7. Writes logs and metadata files depending on mode
-
 ## Output
 ### Non-append mode
 Creates `${ACTIVE_DATA_DIR}/{OUTPUT_DIR}` and populates:
@@ -105,19 +96,3 @@ And copies updated files to the connected study directory at:
   - Append mode target paths missing.
 - `Error: these sample/tarball combinations already exist:`
   - Append input conflicts with existing data.csv.
-
-## Examples
-Show help
-```bash
-activate_data.sh -h
-```
-
-New activation
-```bash
-activate_data.sh -c test.csv -d myproj_mystudy_20260309
-```
-
-Append to existing study
-```bash
-activate_data.sh -c newdata.csv -d myproj_mystudy_20260309 -a -p 12345_myproj
-```
