@@ -11,7 +11,7 @@ create_project.sh -p 12345_MyProject
 
 ## Usage
 ```bash
-create_project.sh -p string_projectname [-h]
+create_project.sh -p <string_projectname> [-h]
 ```
 
 ### Arguments
@@ -53,13 +53,13 @@ Created in `${PROJ_DIR}/${PROJECT_NAME}`:
 - `README.txt` (copied from `${TEMPLATE_DIR}/project_readme.txt`)
 
 ## Error messages
-- `Error: Missing required argument -p (project directory name)`
+- Error: Missing required argument `-p`
   - Required flag (`-p`) not provided.
-- `Config not found: <path>`
+- Config not found: <path>
   - Config file not found at resolved location.
-- `Error: Project README template not found at <path>`
+- Error: Project README template not found at <path>
   - Template file is missing.
-- `Error: Input must follow the format string_projectName`
+- Error: Input must follow the format `string_projectName`
   - Input did not match required naming format.
-- `Output directory already exists. Please choose a different name`
+- Output directory already exists. Please choose a different name
   - Project directory already exists at destination path.
