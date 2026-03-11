@@ -3,7 +3,7 @@ The script is used to activate data for analysis, or in other words, transferrin
 
 ## When to use
 Use this script to populate an activate data directory for a study, either:
-- Initial activation (new output directory)
+- Initial activation (new output directory, before using `create_study.sh`)
 - Append mode (`-a`) to add new data to an existing study/data directory pair
 
 ## Usage
