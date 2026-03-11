@@ -18,7 +18,7 @@ create_study.sh -p <project_name> -d <data_dir> [-h]
 |------|----------|-------------|--------|---------|
 | `-h` | No       | Show help message | None | `-h`|
 | `-p` | Yes      | Project directory name under `PROJ_DIR` | Existing project name | `12345_myProject` |
-| `-d` | Yes      | Data directory name under `ACTIVE_DATA_DIR` | Existing activated data directory | myproject_study_20260310 |
+| `-d` | Yes      | Data directory name under `ACTIVE_DATA_DIR` | Existing activated data directory | `myproject_study_20260310` |
 
 ## Prerequisites
 - Config file must exist at:
