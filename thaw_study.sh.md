@@ -13,7 +13,7 @@ thaw_study.sh -s <study_dir> -p <project_name> [-h]
 | Flag | Required | Description | Format | Example |
 |------|----------|-------------|--------|---------|
 | `-h` | No       | Show help message | None | `-h`|
-| `-s` | Yes      | Study directory name under `PROJ_DIR/study_dir` to freeze | Existing study name | `myproject_study_20260310` |
+| `-s` | Yes      | Study directory name under `PROJ_DIR/study_dir` to thaw | Existing study name | `myproject_study_20260310` |
 | `-p` | Yes      | Project directory name under `PROJ_DIR` | Existing project name | `12345_myProject` |
 
 ## Prerequisites
