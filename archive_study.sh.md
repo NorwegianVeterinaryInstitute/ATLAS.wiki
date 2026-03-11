@@ -1,7 +1,7 @@
 ## Purpose
 Archive a study by creating a tarball, transferring it to `ARCHIVE_DIR`, validating checksums, and cleaning up local study data after success.
 #### File deletion warning:
-The script will delete the local study directory after successful archiving, as well as the connected active data directory in ACTIVE_DATA_DIR/study_${study_dir}. This is done by design.
+The script will delete the local study directory after successful archiving, as well as the connected active data directory in `ACTIVE_DATA_DIR/study_${study_dir}`. This is done by design.
 
 ## When To Use
 Use this script when a study is finalized and should be moved from active project storage to permanent archive storage.
