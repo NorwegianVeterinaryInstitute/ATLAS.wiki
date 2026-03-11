@@ -6,20 +6,9 @@ Use this script to populate an activate data directory for a study, either:
 - Initial activation (new output directory)
 - Append mode (`-a`) to add new data to an existing study/data directory pair
 
-## Quick Start
-
-```bash
-activate_data.sh -c samples.csv -d myproj_study1_20260309
-```
-
-Append mode example:
-```bash
-activate_data.sh -c new_samples.csv -d myproj_study1_20260309 -a -p 12345_myproj
-```
-
 ## Usage
 ```bash
-activate_data.sh -c INPUT_CSV -d OUTPUT_DIR [-a] [-p PROJECT_NAME] [-h]
+activate_data.sh -c <input_csv> -d <output_dir> [-a] [-p <project_name>] [-h]
 ```
 
 ### Arguments
