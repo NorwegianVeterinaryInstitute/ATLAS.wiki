@@ -29,8 +29,8 @@ create_study.sh -p <project_name> -d <data_dir> [-h]
   - `ACTIVE_DATA_DIR`
   - `TEMPLATE_DIR`
 - Required directories/files must already exist:
-  - `${PROJ_DIR}/${PROJECT_NAME}`
-  - `${ACTIVE_DATA_DIR}/${DATA_DIR}`
+  - `${PROJ_DIR}/${project_name}`
+  - `${ACTIVE_DATA_DIR}/${data_dir}`
   - `${TEMPLATE_DIR}/study_readme.txt`
 - Activated data directory should contain:
   - `info.txt`
@@ -59,8 +59,8 @@ A study directory will be created under `${PROJ_DIR}/${PROJECT_NAME}`, with the 
 - Config not found: <path>
   - Config file missing at resolved location.
 - Supplied project directory does not exist.
-  - Project directory under PROJ_DIR not found.
+  - Project directory under `PROJ_DIR` not found.
 - Supplied data directory does not exist.
-  - Data directory under ACTIVE_DATA_DIR not found.
+  - Data directory under `ACTIVE_DATA_DIR` not found.
 - Output study directory already exists.
   - Target study path already exists.
