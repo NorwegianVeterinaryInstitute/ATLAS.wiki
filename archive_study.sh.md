@@ -51,7 +51,7 @@ In project storage:
 - Config not found: ...
   - Config file was not found at resolved path.
 - Supplied project directory does not exist.
-  - Project path under PROJ_DIR not found.
+  - Project path under `PROJ_DIR` not found.
 - Supplied study directory does not exist.
   - Study path not found.
 - Study already archived. Please verify name of the study.
