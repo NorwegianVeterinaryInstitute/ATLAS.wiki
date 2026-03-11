@@ -9,6 +9,7 @@ Optional: The scripts may be linked to a `bin` directory on your system to make 
 
 # Dependencies
 ATLAS is written with GNU bash, version 5.1.8(1)-release (x86_64-redhat-linux-gnu).
+Additionally, the following dependencies are required:
 - `rsync` version >= 3.2.5
 - `sha512sum` >= 8.32
 - `dos2unix` >= 7.4.2
