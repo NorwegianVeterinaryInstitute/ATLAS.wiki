@@ -9,6 +9,9 @@ Optional: The scripts may be linked to a `bin` directory on your system to make 
 
 # Dependencies
 ATLAS is written with GNU bash, version 5.1.8(1)-release (x86_64-redhat-linux-gnu).
+- `rsync` version >= 3.2.5
+- `sha512sum` >= 8.32
+- `dos2unix` >= 7.4.2
 
 # Configuration
 ATLAS' paths and variables are set with a configuration file. The scripts assume this file is located in `$HOME/.config/atlas/config.sh`. Users can also set an alternative path by setting an `XDG_CONFIG_HOME` variable, pointing to a directory containing `atlas/config.sh`. An example config file can be found in the `etc` directory in this GitHub repository.
