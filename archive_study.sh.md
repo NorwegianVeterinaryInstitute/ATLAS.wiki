@@ -55,12 +55,12 @@ In project storage:
 - Supplied study directory does not exist.
   - Study path not found.
 - Study already archived. Please verify name of the study.
-  - Same archive already exists in ARCHIVE_DIR.
-- The sandbox directory is still present in the study.
+  - Same archive already exists in `ARCHIVE_DIR`.
+- The `sandbox` directory is still present in the study.
   - Cleanup requirement not satisfied.
-- The results directory is not present in the study.
+- The `results` directory is not present in the study.
   - Required structure missing.
-- The data directory is not present in the study.
+- The `data` directory is not present in the study.
   - Required structure missing.
 - Error: Archive verification failed. Deleting corrupt archive.
   - Tarball could not be read.
