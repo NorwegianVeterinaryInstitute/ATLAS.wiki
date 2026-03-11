@@ -1,5 +1,5 @@
 ## Purpose
-Freeze a study by packaging it into a tarball, copying it to freezer storage, verifying integrity, and removing local study/data after successful transfer.
+Freeze a study by packaging it into a tarball, copying it to freezer storage, verifying integrity, and removing local study/data after successful transfer. Note: This is NOT the same as permanent archiving of a project. Please see [archive_study.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/archive_study.sh) for more information on archiving studies.
 #### File deletion warning:
 The script will delete the local study directory after successful freeze, as well as the connected active data directory in `ACTIVE_DATA_DIR/study_${study_dir}`. This is done by design, as the data will be reconstituted when thawing the study with `thaw.sh`.
 
