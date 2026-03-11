@@ -11,7 +11,7 @@ Optional: The scripts may be linked to a `bin` directory on your system to make 
 ATLAS is written with GNU bash, version 5.1.8(1)-release (x86_64-redhat-linux-gnu).
 
 # Configuration
-ATLAS' paths and variables are set with a configuration file. The scripts assume this file is located in `$HOME/.config/atlas/config.sh`. Users can also set an alternative path by setting an `XDG_CONFIG_HOME` variable, pointing to a directory containing `atlas/config.sh`.
+ATLAS' paths and variables are set with a configuration file. The scripts assume this file is located in `$HOME/.config/atlas/config.sh`. Users can also set an alternative path by setting an `XDG_CONFIG_HOME` variable, pointing to a directory containing `atlas/config.sh`. An example config file can be found in the `etc` directory in this GitHub repository.
 The file must contain values for the following variables:
 
 ```
@@ -30,4 +30,4 @@ Variable explanations:
 - `FREEZE_DIR`: The directory where studies are temporarily frozen by `freeze_study.sh`
 - `ARCHIVE_DIR`: The directory where studies are archived by `archive_study.sh`
 - `TEMPLATE_DIR`: The directory that holds the various README templates used in ATLAS
-- `ARCHIVE_SIZE_THRESHOLD`: The maximum allowed size of a study (in gb) in `archive_study.sh` without the script throwing a warning
+- `ARCHIVE_SIZE_THRESHOLD_GB`: The maximum allowed size of a study (in gb) in `archive_study.sh` without the script throwing a warning
