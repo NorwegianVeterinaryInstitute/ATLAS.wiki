@@ -14,7 +14,7 @@
 ### [create_study.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/create_study.sh)
 ### [freeze_study.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/freeze_study.sh)
 ### [thaw_study.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/thaw_study.sh)
-### [Archive Study](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Archive-Study)
+### [archive_study.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/archive_study.sh)
 
 # Saga users
 ### [Saga configuration](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Saga-configuration)
