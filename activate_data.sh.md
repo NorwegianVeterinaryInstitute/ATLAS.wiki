@@ -84,15 +84,15 @@ And copies updated files to the connected study directory at:
 ``${PROJ_DIR}/${PROJECT_NAME}/study_${OUTPUT_DIR}`
 
 ## Error Messages
-- `Error: Missing required argument <flag>...`
+- Error: Missing required argument <flag>...
   - Missing required argument to the respective flag.
-- `Error: Append mode requires -p...`
+- Error: Append mode requires `-p`...
   - `-a` used without `-p`
-- `Config not found: <path>`
+- Config not found: <path>
   - Config file not found at resolved location.
-- `Error: Invalid date...`
+- Error: Invalid date...
   - Date part of `-d` is not a real `YYYYMMDD`.
-- `Output directories do not exist, cannot append`
+- Output directories do not exist, cannot append
   - Append mode target paths missing.
-- `Error: these sample/tarball combinations already exist:`
+- Error: these sample/tarball combinations already exist:...
   - Append input conflicts with existing data.csv.
