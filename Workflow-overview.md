@@ -1,5 +1,7 @@
 # Core concepts
-Conceptually, ATLAS follows six core concepts: Project, Study, Activation, Freezing, Thawing, and Archiving. All of these concepts work together to enable reproducible and collaborative analyses of sequencing data. Each concept is described in detail below.
+Conceptually, ATLAS follows six core concepts: Project, Study, Activation, Freezing, Thawing, and Archiving. All of these concepts work together to enable reproducible and collaborative analyses of sequencing data. The figure below summarises the workflow defined in ATLAS.
+
+<img width="100%" alt="atlas_data_flow" src="https://github.com/user-attachments/assets/7e097f02-e696-4d07-b441-eb1bfebfad20" />
 
 ### Project
 A project is defined as a specific top-level entity, such as research project or a surveillance programme. The key function of the project is to group different studies together under the same top-level directory. This makes it easier to find the directories, and makes it easier to collaborate between colleagues.
@@ -15,8 +17,3 @@ Freezing involves temporarily packing and moving a study to a storage directory.
 
 ### Archive
 Achiving a study is to permanently pack and move a study for long-term storage. This is done on complete studies. The idea is to create a tarball that can be shared, f.ex. in a research paper.
-
-# Workflow example
-The directory paths used in ATLAS are provided in a configuration file, which makes ATLAS flexible for many system set-ups. Below is an example of ATLAS from our storage and HPC systems.
-
-![](https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/main/img/atlas_data_flow.png)
