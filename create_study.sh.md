@@ -9,7 +9,7 @@ Use this script after:
 The script will create the study structure and links FASTQ files from active data.
 
 ## Usage
-```
+```bash
 create_study.sh -p <project_name> -d <data_dir> [-h]
 ```
 
