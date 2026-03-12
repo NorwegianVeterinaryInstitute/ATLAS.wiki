@@ -4,11 +4,6 @@ The script will generate a directory in `PROJ_DIR`, defined in the configuration
 ## When To Use
 Use this script when starting a new project before creating studies or activating data.
 
-## Quick Start
-```bash
-create_project.sh -p 12345_MyProject
-```
-
 ## Usage
 ```bash
 create_project.sh -p <string_projectname> [-h]
