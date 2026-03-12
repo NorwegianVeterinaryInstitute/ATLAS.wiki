@@ -1,6 +1,13 @@
 Conceptually, ATLAS follows six core concepts: Project, Study, Activation, Freezing, Thawing, and Archiving. All of these concepts work together to enable reproducible and collaborative analyses of sequencing data. The figure below summarises the workflow defined in ATLAS.
 
-<img width="100%" alt="atlas_data_flow" src="https://github.com/user-attachments/assets/7e097f02-e696-4d07-b441-eb1bfebfad20" />
+<img width="100%" alt="atlas_data_flow" src="https://github.com/user-attachments/assets/25027193-9392-44c9-82b4-ef8679198f8d" />
+
+<p align="center">
+ATLAS Workflow: The data flow in ATLAS is summarised in the figure above. The depicted database figures in four colours represent the core locations in ATLAS: <code>ACTIVE_DATA_DIR</code> (red), <code>PROJ_DIR</code> (green), <code>FREEZE_DIR</code> (blue), and <code>ARCHIVE_DIR</code> (orange). First, the <code>create_project.sh</code> script generates a project directory in <code>PROJ_DIR</code>. Then, <code>activate_data.sh</code> activates data from tarball storage, and <code>create_study.sh</code> creates the study directory connected to the activated data in said project directory. The user then has the possibility to freeze the study temporarily with <code>freeze_study.sh</code>, which will pack and move the study directory to <code>FREEZE_DIR</code>, followed by removal of the connected activated data. The frozen data can then be thawed with <code>thaw_study.sh</code>, where the study will be moved back to the project directory, and the connected active data will be reconstituted automatically. Lastly, when the study is finished, the user can archive it permanently using the <code>archive_study.sh</code>, which will pack and move the study to <code>ARCHIVE_DIR</code>. Figure created in BioRender.
+</p>
+
+***
+
 
 ### Project
 A project is defined as a top-level entity, such as research project or a surveillance programme. The key function of the project is to group different studies together under the same top-level directory. This makes it easier to find the studies, and makes it easier to collaborate between colleagues. The project directory is designed to have a longer life-span than a study, as the project may for example be a permanent grouping, e.g. ringtests, surveillance, or other activities with no foreseeable end date. Within the scripts, the project directory is not controlled in any other way than the naming convention when it is generated, providing flexibility for the user. Lastly, the project directories are not removed by ATLAS, and if a project is complete this directory needs to be removed manually.
