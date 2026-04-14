@@ -81,7 +81,7 @@ Updates existing active/study directories and adds:
 - Updated `missing_samples.csv`, if relevant
 
 And copies updated files to the connected study directory at:
-``${PROJ_DIR}/${PROJECT_NAME}/study_${OUTPUT_DIR}`
+`${PROJ_DIR}/${PROJECT_NAME}/study_${OUTPUT_DIR}`
 
 ## Error Messages
 - Error: Missing required argument <flag>...
