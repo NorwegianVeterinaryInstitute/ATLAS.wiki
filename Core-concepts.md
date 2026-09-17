@@ -1,6 +1,6 @@
 Conceptually, ATLAS follows six core concepts: Project, Study, Activation, Freezing, Thawing, and Archiving. All of these concepts work together to enable reproducible and collaborative analyses of sequencing data. The figure below summarises the workflow defined in ATLAS.
 
-<img width="100%" alt="atlas_data_flow" src="https://github.com/user-attachments/assets/00b46db3-383a-4ca0-9faf-420124636ec1" />
+<img width="100%" alt="atlas_data_flow" src="https://github.com/NorwegianVeterinaryInstitute/ATLAS/blob/main/img/atlas_data_flow.png" />
 
 
 
