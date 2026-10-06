@@ -3,6 +3,7 @@
 ### [Core concepts](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Core-concepts)
 
 ### [Installation and configuration](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Installation-and-configuration)
+### [Testing](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/Testing)
 
 # Script pages
 ### [create_project.sh](https://github.com/NorwegianVeterinaryInstitute/ATLAS/wiki/create_project.sh)
